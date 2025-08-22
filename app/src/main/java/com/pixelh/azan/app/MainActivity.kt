@@ -1,4 +1,4 @@
-package com.pixelh.azan
+package com.pixelh.azan.app
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
